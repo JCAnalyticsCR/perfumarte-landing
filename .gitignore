@@ -14,3 +14,6 @@ dist/
 .env.*
 CLAUDE.local.md
 *.zip
+
+# Variantes de diseño temporales
+_var-*.dc.html

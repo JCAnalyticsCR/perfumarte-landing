@@ -8,6 +8,13 @@ npx serve .
 
 ---
 
+## Versión 3 (13 dic 2026)
+
+- **Carrusel en movimiento:** los 10 perfumes pasan solos en bucle continuo (38 px/s), con desvanecido en los bordes; se pausa con el cursor, al tocar, con la rueda o con el foco del teclado, y se detiene fuera de pantalla. Respeta `prefers-reduced-motion`.
+- **Catálogo general con filtro de estilo:** Todos · Para ella · Para él · Unisex, más rangos de precio y buscador. "Todos" intercala los tres estilos. Los perfumes sin precio publicado muestran "Consultar precio" y abren WhatsApp pidiendo el precio. Datos nuevos en `perfumarte-data.js` (`catalogoEl`, `catalogoUnisex`), tomados de las publicaciones de Facebook; **confirmar con el cliente precios y clasificación**.
+- **Ubicación tipo tarjeta de boutique** (elegida entre dos propuestas): estado en vivo "Abierto ahora / Cerrado" con la hora de Costa Rica, horario con el día actual resaltado, rating de Google y mapa enmarcado.
+- **Footer:** cierre de marca en Allura, columnas de contacto y redes, y sello "Elaborado por" con el logo de JC Analytics enlazado a jcanalytic.com.
+
 ## Versión 2 (13 dic 2026): cambios sobre el handoff original
 
 El prototipo publicado ya no sigue al pie de la letra las secciones descritas más abajo; estas son las diferencias:
