@@ -1,25 +1,42 @@
 <!DOCTYPE html>
-<html>
+<html lang="es">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Perfumarte CR · El arte de la fragancia · Alajuela Centro</title>
+<meta name="description" content="Perfumes de diseñador, perfumes árabes y tenis originales en Alajuela Centro. Atención privada por WhatsApp y entrega en todo Costa Rica.">
 <script src="./support.js"></script>
 </head>
 <body>
 <x-dc>
-<helmet><link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Allura&family=Montserrat:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet"><script src="./perfumarte-data.js"></script><style>html{scroll-behavior:smooth}body{margin:0;background:#000}a{color:#D5AF66}a:hover{color:#FFE591}</style></helmet>
+<helmet><link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Allura&family=Montserrat:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet"><script src="./perfumarte-data.js"></script><style>
+html{scroll-behavior:smooth}body{margin:0;background:#000}a{color:#D5AF66}a:hover{color:#FFE591}
+.rail{scrollbar-width:none;-ms-overflow-style:none}.rail::-webkit-scrollbar{display:none}
+.clamp2{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.clamp3{display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.kicker{display:flex;align-items:center;gap:14px;font-size:11px;font-weight:600;letter-spacing:.34em;text-transform:uppercase;color:#D5AF66}
+.kicker:before{content:"";width:34px;height:1px;background:linear-gradient(90deg,#9C6E42,#FFE591)}
+.ph::placeholder{color:#7d7466}
+.map{filter:grayscale(1) invert(.9) sepia(.35) hue-rotate(-12deg) contrast(.92) brightness(.95)}
+@media (max-width:760px){.nav{display:none!important}.hide-m{display:none!important}.fbar{padding-right:20px!important;padding-bottom:88px!important}.krail{grid-template-columns:none!important;grid-auto-flow:column;grid-auto-columns:80%;overflow-x:auto;scroll-snap-type:x mandatory}.krail>a{scroll-snap-align:start}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style></helmet>
 <div style="background:#000;color:#fff;font-family:Montserrat,sans-serif;overflow-x:hidden">
-  <div data-screen-label="Header" style="position:sticky;top:0;z-index:20;background:rgba(0,0,0,.92);border-bottom:1px solid #392F1A">
-    <div style="max-width:1168px;margin:0 auto;padding:12px clamp(20px,4.4vw,56px);display:flex;align-items:center;justify-content:space-between;gap:16px 28px;flex-wrap:wrap">
-      <div style="width:160px;height:48px;overflow:hidden;flex:none"><img src="img/p02.jpg" alt="PerfumArte" style="width:180px;margin:-91px 0 0 -12px;mix-blend-mode:screen;display:block"></div>
-      <div style="display:flex;gap:clamp(16px,3vw,36px);font-size:12px;font-weight:500;letter-spacing:.18em;text-transform:uppercase">
-        <a href="#perfumes" style="color:#EEE6E6;text-decoration:none" style-hover="color:#FFE591">Perfumes</a><a href="#colecciones" style="color:#EEE6E6;text-decoration:none" style-hover="color:#FFE591">Colecciones</a><a href="#tenis" style="color:#EEE6E6;text-decoration:none" style-hover="color:#FFE591">Tenis</a><a href="#ubicacion" style="color:#EEE6E6;text-decoration:none" style-hover="color:#FFE591">Ubicación</a>
+
+  <!-- HEADER -->
+  <div data-screen-label="Header" style="position:sticky;top:0;z-index:20;background:rgba(0,0,0,.86);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:1px solid #392F1A">
+    <div style="max-width:1168px;margin:0 auto;padding:10px clamp(20px,4.4vw,56px);display:flex;align-items:center;justify-content:space-between;gap:16px 28px">
+      <a href="#inicio" style="width:150px;height:44px;overflow:hidden;flex:none;display:block"><img src="img/p02.jpg" alt="PerfumArte" style="width:168px;margin:-85px 0 0 -11px;mix-blend-mode:screen;display:block"></a>
+      <div class="nav" style="display:flex;gap:clamp(16px,2.6vw,32px);font-size:11px;font-weight:500;letter-spacing:.2em;text-transform:uppercase">
+        <a href="#perfumes" style="color:#EEE6E6;text-decoration:none" style-hover="color:#FFE591">Perfumes</a><a href="#colecciones" style="color:#EEE6E6;text-decoration:none" style-hover="color:#FFE591">Colecciones</a><a href="#ella" style="color:#EEE6E6;text-decoration:none" style-hover="color:#FFE591">Para ella</a><a href="#tenis" style="color:#EEE6E6;text-decoration:none" style-hover="color:#FFE591">Tenis</a><a href="#ubicacion" style="color:#EEE6E6;text-decoration:none" style-hover="color:#FFE591">Ubicación</a>
       </div>
-      <a href="{{ wa }}" style="border:1px solid #D5AF66;color:#D5AF66;padding:11px 22px;font-size:12px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;text-decoration:none" style-hover="background:#D5AF66;color:#000">Atención privada</a>
+      <div style="display:flex;align-items:center;gap:8px"><div class="hide-m" style="display:flex;gap:6px"><a href="https://www.facebook.com/perfumaaartecr" target="_blank" rel="noopener" aria-label="Facebook de Perfumarte CR" title="Facebook de Perfumarte CR" style="width:34px;height:34px;display:inline-flex;align-items:center;justify-content:center;border:1px solid #392F1A;color:#D5AF66;text-decoration:none;transition:border-color .3s,color .3s,background .3s" style-hover="border-color:#FFE591;color:#000;background:#D5AF66"><svg viewBox="0 0 24 24" width="17" height="17" fill="currentColor" aria-hidden="true"><path d="M13.5 21v-7.5h2.6l.4-3h-3V8.6c0-.9.3-1.5 1.5-1.5h1.6V4.4c-.3 0-1.2-.1-2.3-.1-2.3 0-3.9 1.4-3.9 4v2.2H7.8v3h2.6V21h3.1z"/></svg></a><a href="https://www.instagram.com/perfumaaartecr/" target="_blank" rel="noopener" aria-label="Instagram de Perfumarte CR" title="Instagram de Perfumarte CR" style="width:34px;height:34px;display:inline-flex;align-items:center;justify-content:center;border:1px solid #392F1A;color:#D5AF66;text-decoration:none;transition:border-color .3s,color .3s,background .3s" style-hover="border-color:#FFE591;color:#000;background:#D5AF66"><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.3" cy="6.7" r="1" fill="currentColor" stroke="none"/></svg></a><a href="https://www.tiktok.com/@perfumaaartecr" target="_blank" rel="noopener" aria-label="TikTok de Perfumarte CR" title="TikTok de Perfumarte CR" style="width:34px;height:34px;display:inline-flex;align-items:center;justify-content:center;border:1px solid #392F1A;color:#D5AF66;text-decoration:none;transition:border-color .3s,color .3s,background .3s" style-hover="border-color:#FFE591;color:#000;background:#D5AF66"><svg viewBox="0 0 24 24" width="17" height="17" fill="currentColor" aria-hidden="true"><path d="M16.6 3c.4 2.3 1.8 3.8 4 4v3.1c-1.5.1-2.9-.4-4-1.2v6.4a5.6 5.6 0 1 1-5.6-5.6c.3 0 .6 0 .9.1v3.2a2.5 2.5 0 1 0 1.6 2.3V3h3.1z"/></svg></a></div>
+      <a href="{{ wa }}" target="_blank" rel="noopener" style="border:1px solid #D5AF66;color:#D5AF66;padding:10px 20px;font-size:11px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;text-decoration:none;white-space:nowrap" style-hover="background:#D5AF66;color:#000">Atención privada</a></div>
     </div>
   </div>
 
-  <div data-screen-label="Hero" onMouseMove="{{ move }}" style="position:relative;padding:52px clamp(20px,4.4vw,56px) 60px;overflow:hidden;text-align:center">
+  <!-- HERO -->
+  <div id="inicio" data-screen-label="Hero" onMouseMove="{{ move }}" style="position:relative;padding:44px clamp(20px,4.4vw,56px) 48px;overflow:hidden;text-align:center">
     <div style="position:absolute;inset:0;background:radial-gradient(560px circle at var(--mx,50%) var(--my,48%),rgba(213,175,102,.34),rgba(57,47,26,.3) 42%,transparent 72%);pointer-events:none"></div>
     <div data-drift="1" style="position:absolute;left:-8%;top:8%;width:46%;height:60%;background:radial-gradient(ellipse at center,rgba(156,110,66,.38),transparent 68%);filter:blur(40px);pointer-events:none"></div>
     <div data-drift="1" style="position:absolute;right:-10%;top:30%;width:52%;height:64%;background:radial-gradient(ellipse at center,rgba(213,175,102,.22),transparent 68%);filter:blur(50px);pointer-events:none"></div>
@@ -39,116 +56,168 @@
       </div>
     </sc-if>
     <div style="position:relative;max-width:1168px;margin:0 auto">
-      <div style="font-size:12px;letter-spacing:.34em;text-transform:uppercase;color:#D5AF66">El arte de la fragancia · Alajuela Centro</div>
+      <div style="font-size:11px;letter-spacing:.38em;text-transform:uppercase;color:#D5AF66">El arte de la fragancia · Alajuela Centro</div>
       <h1 style="margin:14px 0 0;font-weight:800;font-size:clamp(20px,2.4vw,30px);letter-spacing:.3em;text-transform:uppercase;line-height:1.1">{{ fraseA }}</h1>
       <div style="font-family:Allura,cursive;font-size:clamp(64px,9.5vw,120px);line-height:.95;background:linear-gradient(135deg,#9C6E42 0%,#D5AF66 50%,#FFE591 100%);-webkit-background-clip:text;background-clip:text;color:transparent;padding:0 20px 14px">{{ fraseB }}</div>
-      <div style="display:flex;flex-wrap:wrap;gap:clamp(12px,1.8vw,22px);justify-content:center;padding:56px 0 34px;transform:perspective(1200px) rotateY(calc(var(--tx,0)*7deg)) rotateX(calc(var(--ty,0)*-5deg));transition:transform .25s ease-out">
+      <div style="display:flex;flex-wrap:wrap;gap:clamp(12px,1.8vw,22px);justify-content:center;padding:44px 0 30px;transform:perspective(1200px) rotateY(calc(var(--tx,0)*7deg)) rotateX(calc(var(--ty,0)*-5deg));transition:transform .25s ease-out">
         <sc-for list="{{ spot }}" as="s" hint-placeholder-count="6">
           <div onMouseEnter="{{ s.enter }}" onClick="{{ s.enter }}" style="width:clamp(100px,13vw,168px);cursor:pointer;transform:{{ s.tf }};transition:transform .55s cubic-bezier(.2,.8,.2,1)">
             <div data-float="1" style="aspect-ratio:168/290;border-radius:999px 999px 0 0;overflow:hidden;border:1px solid {{ s.bd }};box-shadow:{{ s.sh }};filter:{{ s.fl }};transition:filter .55s,box-shadow .55s,border-color .55s;background:#000"><img src="{{ s.img }}" alt="{{ s.n }}" style="display:block;width:100%;height:100%;object-fit:cover;object-position:{{ s.pos }};transform:scale(1.35);transform-origin:{{ s.pos }}"></div>
           </div>
         </sc-for>
       </div>
-      <div style="min-height:230px">
+      <div style="min-height:210px">
         <div style="font-size:11px;font-weight:600;letter-spacing:.28em;text-transform:uppercase;color:#FFE591;min-height:16px">{{ aP.tag }}</div>
         <div style="font-family:Allura,cursive;font-size:clamp(46px,6vw,76px);line-height:1.05;color:#D5AF66">{{ aP.n }}</div>
         <div style="font-size:12px;font-weight:600;letter-spacing:.28em;text-transform:uppercase;color:#EEE6E6">{{ aP.b }}</div>
-        <p style="margin:14px auto 0;max-width:560px;font-size:15px;line-height:1.6;color:#EEE6E6">{{ aP.c }}</p>
-        <div style="display:flex;flex-wrap:wrap;gap:16px 22px;justify-content:center;align-items:center;margin-top:22px"><span style="font-size:22px;font-weight:700;color:#FFE591">{{ aP.price }}</span><a data-pulse="1" href="{{ aP.wa }}" style="background:linear-gradient(135deg,#9C6E42 0%,#D5AF66 50%,#FFE591 100%);color:#000;padding:16px 34px;font-size:13px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;text-decoration:none">Reservar el mío</a></div>
+        <p style="margin:12px auto 0;max-width:560px;font-size:15px;line-height:1.6;color:#EEE6E6">{{ aP.c }}</p>
+        <div style="display:flex;flex-wrap:wrap;gap:16px 22px;justify-content:center;align-items:center;margin-top:20px"><span style="font-size:22px;font-weight:700;color:#FFE591">{{ aP.price }}</span><a data-pulse="1" href="{{ aP.wa }}" target="_blank" rel="noopener" style="background:linear-gradient(135deg,#9C6E42 0%,#D5AF66 50%,#FFE591 100%);color:#000;padding:16px 34px;font-size:13px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;text-decoration:none">Reservar el mío</a></div>
       </div>
     </div>
   </div>
 
-  <div data-screen-label="Confianza" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:1px;background:#392F1A;border-top:1px solid #392F1A;border-bottom:1px solid #392F1A;text-align:center;font-size:12px;font-weight:600;letter-spacing:.24em;text-transform:uppercase;color:#D5AF66">
-    <div style="padding:22px;background:#000">Original, siempre</div><div style="padding:22px;background:#000">Entrega en todo Costa Rica</div><div style="padding:22px;background:#000">Atención uno a uno por WhatsApp</div>
+  <!-- CONFIANZA -->
+  <div data-screen-label="Confianza" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:1px;background:#392F1A;border-top:1px solid #392F1A;border-bottom:1px solid #392F1A;text-align:center;font-size:11px;font-weight:600;letter-spacing:.24em;text-transform:uppercase;color:#D5AF66">
+    <div style="padding:18px;background:#000">Original, siempre</div><div style="padding:18px;background:#000">Entrega en todo Costa Rica</div><div style="padding:18px;background:#000">Atención uno a uno por WhatsApp</div><a href="{{ mapPlace }}" target="_blank" rel="noopener" style="padding:18px;background:#000;text-decoration:none;color:#D5AF66"><span style="color:#FFE591">★ 5,0</span> en Google · 37 reseñas</a>
   </div>
 
-  <div id="perfumes" data-screen-label="Perfumes" style="max-width:1168px;margin:0 auto;padding:80px clamp(20px,4.4vw,56px);scroll-margin-top:72px">
-    <div style="font-size:12px;letter-spacing:.34em;text-transform:uppercase;color:#D5AF66">La selección</div>
-    <h2 style="margin:10px 0 40px;font-size:clamp(28px,3.2vw,36px);font-weight:700">Diez piezas de la casa</h2>
-    <div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(190px,1fr));gap:36px 22px">
+  <!-- I · PERFUMES (carrusel) -->
+  <div id="perfumes" data-screen-label="Perfumes" style="max-width:1168px;margin:0 auto;padding:64px clamp(20px,4.4vw,56px) 56px;scroll-margin-top:66px">
+    <div style="display:flex;justify-content:space-between;align-items:flex-end;gap:16px;margin-bottom:28px">
+      <div><div class="kicker">I · La selección</div><h2 style="margin:12px 0 0;font-size:clamp(26px,3vw,34px);font-weight:700">Diez piezas de la casa</h2></div>
+      <div style="display:flex;gap:8px;flex:none"><button onClick="{{ railPrev }}" aria-label="Anterior" style="width:46px;height:46px;background:transparent;border:1px solid #392F1A;color:#D5AF66;font-size:18px;cursor:pointer" style-hover="border-color:#FFE591;color:#FFE591">←</button><button onClick="{{ railNext }}" aria-label="Siguiente" style="width:46px;height:46px;background:transparent;border:1px solid #392F1A;color:#D5AF66;font-size:18px;cursor:pointer" style-hover="border-color:#FFE591;color:#FFE591">→</button></div>
+    </div>
+    <div id="rail" class="rail" style="display:grid;grid-auto-flow:column;grid-auto-columns:clamp(200px,22vw,236px);gap:20px;overflow-x:auto;scroll-snap-type:x mandatory;padding:10px 2px 6px">
       <sc-for list="{{ products }}" as="p" hint-placeholder-count="10">
-        <div style="display:flex;flex-direction:column">
-          <div style="border:1px solid #392F1A;padding:7px;filter:brightness(.72);transition:filter .45s,border-color .45s,transform .45s" style-hover="border-color:#FFE591;filter:brightness(1.05);transform:translateY(-8px)"><img src="{{ p.img }}" alt="{{ p.n }}" style="display:block;width:100%;aspect-ratio:4/5;object-fit:cover"></div>
-          <div style="margin-top:14px;font-size:10px;letter-spacing:.2em;color:#D5AF66">N.º {{ p.num }} · {{ p.b }}</div>
-          <div style="margin-top:6px;font-size:16px;font-weight:700;line-height:1.25">{{ p.n }}</div>
-          <div style="margin-top:6px;font-size:12px;line-height:1.5;color:#cfc7b8;flex:1">{{ p.c }}</div>
-          <div style="margin-top:12px;display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:6px 8px;border-top:1px solid #392F1A;padding-top:12px"><span style="font-size:14px;font-weight:600;color:#FFE591">{{ p.price }}</span><a href="{{ p.wa }}" style="font-size:11px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;text-decoration:none;white-space:nowrap">Reservar →</a></div>
-        </div>
+        <a href="{{ p.wa }}" target="_blank" rel="noopener" aria-label="Cotizar {{ p.n }} por WhatsApp" style="display:flex;flex-direction:column;scroll-snap-align:start;text-decoration:none;color:#fff">
+          <div style="position:relative;border:1px solid #392F1A;padding:6px;filter:brightness(.78);transition:filter .45s,border-color .45s,transform .45s" style-hover="border-color:#FFE591;filter:brightness(1.05);transform:translateY(-6px)"><img src="{{ p.img }}" alt="{{ p.n }}" loading="lazy" style="display:block;width:100%;aspect-ratio:4/5;object-fit:cover"><span style="position:absolute;left:14px;top:14px;font-size:10px;font-weight:600;letter-spacing:.2em;color:#000;background:#D5AF66;padding:4px 8px">N.º {{ p.num }}</span></div>
+          <div style="margin-top:12px;font-size:10px;letter-spacing:.24em;text-transform:uppercase;color:#D5AF66">{{ p.b }}</div>
+          <div class="clamp2" style="margin-top:4px;font-size:15px;font-weight:700;line-height:1.25;min-height:38px">{{ p.n }}</div>
+          <div style="margin-top:10px;display:flex;justify-content:space-between;align-items:baseline;gap:8px;border-top:1px solid #392F1A;padding-top:10px"><span style="font-size:13px;font-weight:600;color:#FFE591">{{ p.price }}</span><span style="font-size:10px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:#D5AF66;white-space:nowrap">Cotizar →</span></div>
+        </a>
       </sc-for>
     </div>
   </div>
 
-  <div id="colecciones" data-screen-label="Khamrah" style="background:#1C1A17;scroll-margin-top:72px">
-    <div style="max-width:1168px;margin:0 auto;padding:80px clamp(20px,4.4vw,56px);display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,380px),1fr));gap:56px;align-items:center">
-      <div style="border:1px solid #9C6E42;padding:10px"><img src="img/p25.jpg" alt="Colección Lattafa Khamrah" style="display:block;width:100%;aspect-ratio:1;object-fit:cover"></div>
-      <div>
-        <div style="font-size:12px;letter-spacing:.34em;text-transform:uppercase;color:#D5AF66">Colección destacada</div>
-        <h2 style="margin:10px 0 32px;font-size:clamp(28px,3.2vw,36px);font-weight:700">Lattafa Khamrah</h2>
-        <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:1px;background:#392F1A;border:1px solid #392F1A">
+  <!-- II · COLECCIONES (pestañas Khamrah / Dupes) -->
+  <div id="colecciones" data-screen-label="Colecciones" style="background:#1C1A17;border-top:1px solid #392F1A;border-bottom:1px solid #392F1A;scroll-margin-top:66px">
+    <div style="max-width:1168px;margin:0 auto;padding:60px clamp(20px,4.4vw,56px)">
+      <div style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-end;gap:18px 24px;margin-bottom:28px">
+        <div><div class="kicker">II · Lujo árabe</div><h2 style="margin:12px 0 0;font-size:clamp(26px,3vw,34px);font-weight:700">{{ tabTitle }}</h2></div>
+        <div style="display:flex;border:1px solid #392F1A">
+          <sc-for list="{{ tabs }}" as="t" hint-placeholder-count="2"><button onClick="{{ t.pick }}" style="font:600 11px Montserrat,sans-serif;letter-spacing:.18em;text-transform:uppercase;padding:13px 20px;border:0;cursor:pointer;background:{{ t.bg }};color:{{ t.fg }}">{{ t.label }}</button></sc-for>
+        </div>
+      </div>
+      <sc-if value="{{ tabKhamrah }}" hint-placeholder-val="{{ true }}">
+        <div class="krail rail" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));gap:1px;background:#392F1A;border:1px solid #392F1A">
           <sc-for list="{{ khamrah }}" as="k" hint-placeholder-count="4">
-            <div style="background:#1C1A17;padding:24px"><div style="display:flex;align-items:baseline;justify-content:space-between;gap:10px"><span style="font-family:Allura,cursive;font-size:38px;line-height:1;color:#D5AF66">{{ k.n }}</span><span style="font-size:10px;letter-spacing:.16em;text-transform:uppercase;color:#FFE591">{{ k.badge }}</span></div><p style="margin:10px 0 14px;font-size:13px;line-height:1.6;color:#cfc7b8">{{ k.t }}</p><a href="{{ k.wa }}" style="font-size:11px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;text-decoration:none">{{ k.price }} · Reservar →</a></div>
+            <a href="{{ k.wa }}" target="_blank" rel="noopener" aria-label="Cotizar Khamrah {{ k.n }} por WhatsApp" style="background:#1C1A17;display:flex;flex-direction:column;text-decoration:none;color:#fff" style-hover="background:#24211c">
+              <div style="overflow:hidden"><img src="{{ k.img }}" alt="Khamrah {{ k.n }}" loading="lazy" style="display:block;width:100%;aspect-ratio:16/10;object-fit:cover;filter:brightness(.8);transition:transform .6s,filter .6s" style-hover="transform:scale(1.05);filter:brightness(1)"></div>
+              <div style="padding:20px 22px 22px;display:flex;flex-direction:column;flex:1">
+                <div style="display:flex;align-items:baseline;justify-content:space-between;gap:10px"><span style="font-family:Allura,cursive;font-size:38px;line-height:1;color:#D5AF66">{{ k.n }}</span><span style="font-size:9px;letter-spacing:.18em;text-transform:uppercase;color:#FFE591">{{ k.badge }}</span></div>
+                <p class="clamp3" style="margin:8px 0 14px;font-size:12.5px;line-height:1.6;color:#cfc7b8;flex:1">{{ k.t }}</p>
+                <span style="font-size:10px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:#D5AF66">{{ k.price }} · Cotizar →</span>
+              </div>
+            </a>
           </sc-for>
         </div>
+      </sc-if>
+      <sc-if value="{{ tabDupes }}" hint-placeholder-val="{{ false }}">
+        <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,330px),1fr));gap:1px;background:#392F1A;border:1px solid #392F1A">
+          <sc-for list="{{ dupes }}" as="d" hint-placeholder-count="7">
+            <a href="{{ d.wa }}" target="_blank" rel="noopener" style="display:flex;align-items:center;gap:16px;padding:14px 18px;background:#1C1A17;text-decoration:none;color:#fff" style-hover="background:#24211c"><img src="{{ d.img }}" alt="" loading="lazy" style="width:52px;height:64px;object-fit:cover;flex:none;border:1px solid #392F1A"><div style="flex:1;min-width:0"><div style="font-size:15px;font-weight:700">{{ d.n }}</div><div class="clamp2" style="margin-top:3px;font-size:12px;color:#cfc7b8">Inspirado en {{ d.i }}</div></div><span style="font-size:10px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:#D5AF66;white-space:nowrap">Pedir →</span></a>
+          </sc-for>
+        </div>
+      </sc-if>
+    </div>
+  </div>
+
+  <!-- III · PARA ELLA (catálogo compacto) -->
+  <div id="ella" data-screen-label="Para ella" style="max-width:1168px;margin:0 auto;padding:60px clamp(20px,4.4vw,56px);scroll-margin-top:66px">
+    <div style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-end;gap:18px 24px;margin-bottom:22px">
+      <div><div class="kicker">III · Catálogo con precios</div><h2 style="margin:12px 0 0;font-size:clamp(26px,3vw,34px);font-weight:700">Para ella <span style="font-family:Allura,cursive;font-weight:400;font-size:1.3em;color:#F6B1CA">· {{ ellaTotal }} fragancias</span></h2></div>
+      <input class="ph" onInput="{{ buscar }}" placeholder="Buscar marca o perfume…" style="width:min(100%,300px);box-sizing:border-box;background:#0d0c0a;border:1px solid #392F1A;color:#EEE6E6;font:400 13px Montserrat,sans-serif;padding:13px 16px;outline:none">
+    </div>
+    <div style="display:flex;gap:8px;flex-wrap:wrap;margin-bottom:18px">
+      <sc-for list="{{ rangos }}" as="r" hint-placeholder-count="5"><button onClick="{{ r.pick }}" style="font:600 11px Montserrat,sans-serif;letter-spacing:.08em;padding:9px 14px;border:1px solid {{ r.bd }};cursor:pointer;background:{{ r.bg }};color:{{ r.fg }}">{{ r.label }}</button></sc-for>
+    </div>
+    <div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,250px),1fr));gap:1px;background:#392F1A;border:1px solid #392F1A;border-top:2px solid #F6B1CA">
+      <sc-for list="{{ ella }}" as="e" hint-placeholder-count="12"><a href="{{ e.wa }}" target="_blank" rel="noopener" style="display:flex;justify-content:space-between;align-items:center;gap:12px;padding:13px 16px;background:#000;font-size:12.5px;color:#EEE6E6;text-decoration:none" style-hover="background:#1C1A17;color:#FFE591"><span>{{ e.n }}</span><span style="font-weight:700;color:#FFE591;white-space:nowrap">{{ e.price }}</span></a></sc-for>
+    </div>
+    <div style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:12px;margin-top:16px;font-size:12px;color:#cfc7b8">
+      <span>{{ ellaInfo }}</span>
+      <sc-if value="{{ hayMas }}" hint-placeholder-val="{{ true }}"><button onClick="{{ toggleTodo }}" style="font:700 11px Montserrat,sans-serif;letter-spacing:.16em;text-transform:uppercase;padding:12px 20px;border:1px solid #D5AF66;background:transparent;color:#D5AF66;cursor:pointer" style-hover="background:#D5AF66;color:#000">{{ toggleLabel }}</button></sc-if>
+    </div>
+  </div>
+
+  <!-- IV · TENIS + PROMO -->
+  <div id="tenis" data-screen-label="Tenis y promoción" style="border-top:1px solid #392F1A;scroll-margin-top:66px">
+    <div style="max-width:1168px;margin:0 auto;padding:60px clamp(20px,4.4vw,56px);display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:24px">
+      <div style="display:grid;grid-template-columns:minmax(0,1fr) minmax(0,.85fr);border:1px solid #392F1A;background:#1C1A17">
+        <div style="padding:30px 28px;display:flex;flex-direction:column;justify-content:center">
+          <div class="kicker">IV · Tenis</div>
+          <h2 style="margin:12px 0 0;font-size:clamp(24px,2.6vw,30px);font-weight:700">Tenis originales</h2>
+          <p style="margin:12px 0 0;font-size:15px;line-height:1.55;color:#EEE6E6">Desde <span style="color:#FFE591;font-weight:700">₡35.000</span> en Adidas, Puma, Nike, New Balance y Asics.</p>
+          <a href="{{ waTenis }}" target="_blank" rel="noopener" style="align-self:flex-start;margin-top:22px;border:1px solid #D5AF66;color:#D5AF66;padding:13px 20px;font-size:11px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;text-decoration:none" style-hover="background:#D5AF66;color:#000">Pedí los tuyos</a>
+        </div>
+        <a href="{{ waTenis }}" target="_blank" rel="noopener" aria-label="Pedir tenis por WhatsApp" style="display:block"><img src="img/p27.jpg" alt="Tenis originales" loading="lazy" style="display:block;width:100%;height:100%;min-height:260px;object-fit:cover;object-position:top"></a>
       </div>
+      <sc-if value="{{ promoActiva }}" hint-placeholder-val="{{ true }}">
+        <div data-screen-label="Promoción" style="position:relative;overflow:hidden;background:linear-gradient(135deg,#9C6E42 0%,#D5AF66 50%,#FFE591 100%);color:#000;padding:34px 30px;display:flex;flex-direction:column;justify-content:center">
+          <div style="position:absolute;right:-20px;bottom:-40px;font-family:Allura,cursive;font-size:200px;line-height:1;color:rgba(0,0,0,.08);pointer-events:none">15%</div>
+          <div style="font-size:11px;font-weight:700;letter-spacing:.34em;text-transform:uppercase">Beneficio de la casa</div>
+          <div style="margin-top:12px;font-size:clamp(22px,2.5vw,30px);font-weight:800;text-transform:uppercase;line-height:1.15">Perfumes van… descuentos vienen</div>
+          <div style="margin-top:8px;font-family:Allura,cursive;font-size:40px;line-height:1">15% en tu segundo perfume</div>
+          <a href="{{ waPromo }}" target="_blank" rel="noopener" style="position:relative;align-self:flex-start;margin-top:22px;background:#000;color:#FFE591;padding:14px 22px;font-size:11px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;text-decoration:none">Aprovechar por WhatsApp</a>
+        </div>
+      </sc-if>
     </div>
   </div>
 
-  <div data-screen-label="Dupes" style="max-width:1168px;margin:0 auto;padding:80px clamp(20px,4.4vw,56px)">
-    <div style="font-size:12px;letter-spacing:.34em;text-transform:uppercase;color:#D5AF66">Dupes de lujo</div>
-    <h2 style="margin:10px 0 36px;font-size:clamp(28px,3.2vw,36px);font-weight:700">Lujo árabe al alcance de tus manos</h2>
-    <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:0 48px">
-      <sc-for list="{{ dupes }}" as="d" hint-placeholder-count="7">
-        <div style="display:flex;align-items:center;gap:18px;padding:16px 0;border-top:1px solid #392F1A"><img src="{{ d.img }}" alt="" style="width:64px;height:80px;object-fit:cover;flex:none"><div style="flex:1"><div style="font-size:16px;font-weight:700">{{ d.n }}</div><div style="margin-top:4px;font-size:13px;color:#cfc7b8">Inspirado en {{ d.i }}</div></div><a href="{{ d.wa }}" style="font-size:11px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;text-decoration:none;white-space:nowrap">Reservar →</a></div>
-      </sc-for>
-    </div>
-  </div>
-
-  <div data-screen-label="Para ella" style="background:#FEF5F8;color:#1C1A17">
-    <div style="max-width:1168px;margin:0 auto;padding:80px clamp(20px,4.4vw,56px)">
-      <div style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-end;gap:20px 24px;margin-bottom:24px">
-        <div><div style="font-size:12px;letter-spacing:.34em;text-transform:uppercase;color:#392F1A">Catálogo con precios</div><h2 style="margin:10px 0 0;font-size:clamp(28px,3.2vw,36px);font-weight:700">Para ella</h2><p style="margin:6px 0 0;font-size:14px;color:#392F1A">{{ ellaCount }} fragancias · toca una para pedirla por WhatsApp</p></div>
-        <div style="display:flex;gap:8px;flex-wrap:wrap">
-          <sc-for list="{{ rangos }}" as="r" hint-placeholder-count="5"><button onClick="{{ r.pick }}" style="font:600 12px Montserrat,sans-serif;letter-spacing:.06em;padding:11px 16px;border:1px solid #1C1A17;cursor:pointer;background:{{ r.bg }};color:{{ r.fg }}">{{ r.label }}</button></sc-for>
+  <!-- V · UBICACIÓN -->
+  <div id="ubicacion" data-screen-label="Ubicación" style="background:#1C1A17;border-top:1px solid #392F1A;scroll-margin-top:66px">
+    <div style="max-width:1168px;margin:0 auto;padding:60px clamp(20px,4.4vw,56px);display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:40px;align-items:stretch">
+      <div style="display:flex;flex-direction:column;justify-content:center">
+        <div class="kicker">V · Ubicación</div>
+        <h2 style="margin:12px 0 16px;font-size:clamp(26px,3vw,34px);font-weight:700">En el corazón de Alajuela Centro</h2>
+        <p style="margin:0;font-size:15px;line-height:1.7;color:#EEE6E6">Calle 4, diagonal a Pollos Papi La Corte.<br>Alajuela, Costa Rica, 20101</p>
+        <div style="margin-top:20px;display:grid;grid-template-columns:auto 1fr;gap:6px 18px;font-size:13px;color:#cfc7b8;border-top:1px solid #392F1A;padding-top:16px;max-width:360px">
+          <span style="color:#D5AF66;letter-spacing:.12em;text-transform:uppercase;font-size:11px;font-weight:600">Lun a sáb</span><span>9:30 a.m. – 5:30 p.m.</span>
+          <span style="color:#D5AF66;letter-spacing:.12em;text-transform:uppercase;font-size:11px;font-weight:600">Domingo</span><span>9:30 a.m. – 3:30 p.m.</span>
+        </div>
+        <div style="display:flex;flex-wrap:wrap;gap:10px;margin-top:24px">
+          <a href="{{ mapDir }}" target="_blank" rel="noopener" style="background:linear-gradient(135deg,#9C6E42 0%,#D5AF66 50%,#FFE591 100%);color:#000;padding:13px 20px;font-size:11px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;text-decoration:none">Cómo llegar · Google Maps</a>
+          <a href="{{ waze }}" target="_blank" rel="noopener" style="border:1px solid #D5AF66;color:#D5AF66;padding:13px 20px;font-size:11px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;text-decoration:none" style-hover="background:#D5AF66;color:#000">Abrir en Waze</a>
         </div>
       </div>
-      <div style="background:#fff;border:1px solid #F6B1CA;padding:10px 24px;columns:3 260px;column-gap:40px;column-rule:1px solid #EEE6E6">
-        <sc-for list="{{ ella }}" as="e" hint-placeholder-count="24"><a href="{{ e.wa }}" style="display:flex;justify-content:space-between;gap:12px;padding:11px 0;border-bottom:1px solid #EEE6E6;font-size:13px;color:#1C1A17;text-decoration:none;break-inside:avoid" style-hover="color:#9C6E42"><span>{{ e.n }}</span><span style="font-weight:700;white-space:nowrap">{{ e.price }}</span></a></sc-for>
+      <div style="position:relative;min-height:320px;border:1px solid #9C6E42;padding:6px;background:#000">
+        <iframe class="map" title="Mapa de Perfumarte CR" src="https://maps.google.com/maps?q=Perfumarte%20CR%2C%20Alajuela&amp;ll=10.0196451,-84.2161836&amp;z=17&amp;hl=es&amp;output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" style="display:block;width:100%;height:100%;min-height:306px;border:0"></iframe>
       </div>
     </div>
   </div>
 
-  <div id="tenis" data-screen-label="Tenis" style="max-width:1168px;margin:0 auto;padding:80px clamp(20px,4.4vw,56px);display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:64px;align-items:center;scroll-margin-top:72px">
-    <div><div style="font-size:12px;letter-spacing:.34em;text-transform:uppercase;color:#D5AF66">Tenis</div><h2 style="margin:10px 0 0;font-size:clamp(28px,3.2vw,36px);font-weight:700">Tenis originales</h2><p style="margin:16px 0 0;font-size:clamp(18px,2vw,22px);line-height:1.5;color:#EEE6E6">Desde <span style="color:#FFE591;font-weight:700">₡35.000</span> en Adidas, Puma, Nike, New Balance y Asics.</p><a href="{{ waTenis }}" style="display:inline-block;margin-top:28px;border:1px solid #D5AF66;color:#D5AF66;padding:16px 28px;font-size:13px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;text-decoration:none" style-hover="background:#D5AF66;color:#000">Pedí los tuyos por WhatsApp</a></div>
-    <div style="border:1px solid #9C6E42;padding:8px;max-width:340px;justify-self:end;width:100%;box-sizing:border-box"><img src="img/p27.jpg" alt="Tenis originales" style="display:block;width:100%;aspect-ratio:4/5;object-fit:cover;object-position:top"></div>
-  </div>
-
-  <sc-if value="{{ promoActiva }}" hint-placeholder-val="{{ true }}">
-    <div data-screen-label="Promoción" style="background:linear-gradient(135deg,#9C6E42 0%,#D5AF66 50%,#FFE591 100%);color:#000">
-      <div style="max-width:1168px;margin:0 auto;padding:40px clamp(20px,4.4vw,56px);display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:20px 32px"><div style="font-size:clamp(20px,2.3vw,26px);font-weight:800;text-transform:uppercase;letter-spacing:.02em">Perfumes van… descuentos vienen: 15% en tu segundo perfume</div><a href="{{ wa }}" style="background:#000;color:#FFE591;padding:16px 26px;font-size:13px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;text-decoration:none;white-space:nowrap">Escríbenos</a></div>
-    </div>
-  </sc-if>
-
-  <div id="ubicacion" data-screen-label="Ubicación" style="background:#1C1A17;scroll-margin-top:72px">
-    <div style="max-width:1168px;margin:0 auto;padding:80px clamp(20px,4.4vw,56px);display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:56px;align-items:stretch">
-      <div><div style="font-size:12px;letter-spacing:.34em;text-transform:uppercase;color:#D5AF66">Ubicación</div><h2 style="margin:10px 0 18px;font-size:clamp(28px,3.2vw,36px);font-weight:700">En el corazón de Alajuela Centro</h2><p style="margin:0;font-size:16px;line-height:1.7;color:#EEE6E6">Alajuela Centro, Calle 4, diagonal a Pollos Papi La Corte.<br>Alajuela, Costa Rica, 20101</p><p style="margin:14px 0 0;font-size:14px;color:#cfc7b8">Horario: por confirmar</p><a href="{{ mapUrl }}" style="display:inline-block;margin-top:26px;border:1px solid #D5AF66;color:#D5AF66;padding:14px 24px;font-size:12px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;text-decoration:none" style-hover="background:#D5AF66;color:#000">Cómo llegar</a></div>
-      <div style="min-height:280px;border:1px solid #392F1A;background:repeating-linear-gradient(45deg,#1C1A17 0 14px,#24211c 14px 28px);display:flex;align-items:center;justify-content:center;font:12px ui-monospace,Menlo,monospace;color:#D5AF66;text-align:center;padding:16px">Mapa de Google · falta el pin exacto</div>
-    </div>
-  </div>
-
+  <!-- FOOTER -->
   <div data-screen-label="Footer" style="border-top:1px solid #392F1A">
-    <div style="max-width:1168px;margin:0 auto;padding:48px clamp(20px,4.4vw,56px);display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:24px">
-      <img src="img/p02.jpg" alt="PerfumArte" style="width:130px;mix-blend-mode:screen">
-      <div style="display:flex;flex-direction:column;gap:8px;font-size:13px;color:#EEE6E6"><div>WhatsApp {{ telDisplay }}</div><div>info.perfumartecr@gmail.com</div><div style="color:#D5AF66">Facebook · Instagram · TikTok @perfumaaartecr</div></div>
+    <div style="max-width:1168px;margin:0 auto;padding:40px clamp(20px,4.4vw,56px) 28px;display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:24px">
+      <img src="img/p02.jpg" alt="PerfumArte" style="width:120px;mix-blend-mode:screen">
+      <div style="display:flex;flex-direction:column;gap:8px;font-size:13px;color:#EEE6E6"><a href="{{ wa }}" target="_blank" rel="noopener" style="color:#EEE6E6;text-decoration:none" style-hover="color:#FFE591">WhatsApp {{ telDisplay }}</a><a href="mailto:info.perfumartecr@gmail.com?subject=Consulta%20desde%20la%20web" style="color:#EEE6E6;text-decoration:none" style-hover="color:#FFE591">info.perfumartecr@gmail.com</a><span style="color:#cfc7b8">Calle 4, Alajuela Centro</span></div>
+      <div style="display:flex;flex-direction:column;gap:12px"><span style="font-size:11px;font-weight:600;letter-spacing:.3em;text-transform:uppercase;color:#D5AF66">Síguenos · @perfumaaartecr</span><div style="display:flex;gap:10px"><a href="https://www.facebook.com/perfumaaartecr" target="_blank" rel="noopener" aria-label="Facebook de Perfumarte CR" title="Facebook de Perfumarte CR" style="width:44px;height:44px;display:inline-flex;align-items:center;justify-content:center;border:1px solid #392F1A;color:#D5AF66;text-decoration:none;transition:border-color .3s,color .3s,background .3s" style-hover="border-color:#FFE591;color:#000;background:#D5AF66"><svg viewBox="0 0 24 24" width="17" height="17" fill="currentColor" aria-hidden="true"><path d="M13.5 21v-7.5h2.6l.4-3h-3V8.6c0-.9.3-1.5 1.5-1.5h1.6V4.4c-.3 0-1.2-.1-2.3-.1-2.3 0-3.9 1.4-3.9 4v2.2H7.8v3h2.6V21h3.1z"/></svg></a><a href="https://www.instagram.com/perfumaaartecr/" target="_blank" rel="noopener" aria-label="Instagram de Perfumarte CR" title="Instagram de Perfumarte CR" style="width:44px;height:44px;display:inline-flex;align-items:center;justify-content:center;border:1px solid #392F1A;color:#D5AF66;text-decoration:none;transition:border-color .3s,color .3s,background .3s" style-hover="border-color:#FFE591;color:#000;background:#D5AF66"><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.3" cy="6.7" r="1" fill="currentColor" stroke="none"/></svg></a><a href="https://www.tiktok.com/@perfumaaartecr" target="_blank" rel="noopener" aria-label="TikTok de Perfumarte CR" title="TikTok de Perfumarte CR" style="width:44px;height:44px;display:inline-flex;align-items:center;justify-content:center;border:1px solid #392F1A;color:#D5AF66;text-decoration:none;transition:border-color .3s,color .3s,background .3s" style-hover="border-color:#FFE591;color:#000;background:#D5AF66"><svg viewBox="0 0 24 24" width="17" height="17" fill="currentColor" aria-hidden="true"><path d="M16.6 3c.4 2.3 1.8 3.8 4 4v3.1c-1.5.1-2.9-.4-4-1.2v6.4a5.6 5.6 0 1 1-5.6-5.6c.3 0 .6 0 .9.1v3.2a2.5 2.5 0 1 0 1.6 2.3V3h3.1z"/></svg></a></div></div>
+    </div>
+    <div style="border-top:1px solid #1C1A17">
+      <div class="fbar" style="max-width:1168px;margin:0 auto;padding:18px clamp(20px,4.4vw,56px) 22px;display:flex;flex-wrap:wrap;justify-content:flex-start;gap:8px 28px;font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:#7d7466;padding-right:170px">
+        <span>© 2026 Perfumarte CR · Alajuela, Costa Rica</span>
+        <span style="color:#392F1A" class="hide-m">|</span>
+        <span>Elaborado por <span style="color:#D5AF66;font-weight:600">JC Analytics</span></span>
+      </div>
     </div>
   </div>
 
-  <a href="{{ wa }}" style="position:fixed;right:20px;bottom:20px;z-index:30;background:#25D366;color:#000;padding:14px 22px;border-radius:999px;font-size:14px;font-weight:700;text-decoration:none;box-shadow:0 10px 30px rgba(0,0,0,.5)" style-hover="color:#000;transform:translateY(-2px)">WhatsApp</a>
+  <a href="{{ wa }}" target="_blank" rel="noopener" style="position:fixed;right:20px;bottom:20px;z-index:30;background:#25D366;color:#000;padding:14px 22px;border-radius:999px;font-size:14px;font-weight:700;text-decoration:none;box-shadow:0 10px 30px rgba(0,0,0,.5)" style-hover="color:#000;transform:translateY(-2px)">WhatsApp</a>
 </div>
 </x-dc>
 <script type="text/x-dc" data-dc-script data-props="{&quot;frase&quot;:{&quot;editor&quot;:&quot;enum&quot;,&quot;options&quot;:[&quot;Que pregunten qué perfume llevas&quot;,&quot;Tu aroma llega antes que tú&quot;,&quot;Hay aromas que no se olvidan&quot;,&quot;Más que perfumes&quot;],&quot;default&quot;:&quot;Que pregunten qué perfume llevas&quot;,&quot;tsType&quot;:&quot;string&quot;,&quot;section&quot;:&quot;Hero&quot;},&quot;fondo&quot;:{&quot;editor&quot;:&quot;enum&quot;,&quot;options&quot;:[&quot;Notas olfativas&quot;,&quot;Celosía árabe&quot;,&quot;Bruma dorada&quot;],&quot;default&quot;:&quot;Notas olfativas&quot;,&quot;tsType&quot;:&quot;string&quot;,&quot;section&quot;:&quot;Hero&quot;},&quot;whatsapp&quot;:{&quot;editor&quot;:&quot;enum&quot;,&quot;options&quot;:[&quot;72138486&quot;,&quot;72138483&quot;],&quot;default&quot;:&quot;72138486&quot;,&quot;tsType&quot;:&quot;string&quot;,&quot;section&quot;:&quot;Pendientes con el cliente&quot;},&quot;mostrarPrecios&quot;:{&quot;editor&quot;:&quot;boolean&quot;,&quot;default&quot;:true,&quot;tsType&quot;:&quot;boolean&quot;,&quot;section&quot;:&quot;Pendientes con el cliente&quot;},&quot;promoActiva&quot;:{&quot;editor&quot;:&quot;boolean&quot;,&quot;default&quot;:true,&quot;tsType&quot;:&quot;boolean&quot;,&quot;section&quot;:&quot;Pendientes con el cliente&quot;}}">
 class Component extends DCLogic {
-  state = { a: 0, rango: 0 };
+  state = { a: 0, rango: 0, tab: 0, q: '', todo: false };
   move = e => {
     const el = e.currentTarget, r = el.getBoundingClientRect();
     const x = (e.clientX - r.left) / r.width, y = (e.clientY - r.top) / r.height;
@@ -157,6 +226,13 @@ class Component extends DCLogic {
     el.style.setProperty('--tx', (x * 2 - 1).toFixed(3));
     el.style.setProperty('--ty', (y * 2 - 1).toFixed(3));
   };
+  rail = dir => () => {
+    const el = document.getElementById('rail');
+    if (!el) return;
+    const reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    el.scrollBy({ left: dir * Math.max(240, el.clientWidth * 0.8), behavior: reduce ? 'auto' : 'smooth' });
+  };
+  buscar = e => this.setState({ q: e.target.value });
   componentDidMount() {
     this.anim();
     if (!window.PERFUMARTE_DATA) this._w = setInterval(() => { if (window.PERFUMARTE_DATA) { clearInterval(this._w); this.forceUpdate(); } }, 100);
@@ -188,11 +264,28 @@ class Component extends DCLogic {
       const on = i === A;
       return Object.assign({}, products[ix], { enter: () => this.setState({ a: i }), tf: on ? 'translateY(-22px) scale(1.16)' : 'translateY(0) scale(1)', fl: on ? 'brightness(1.05)' : 'brightness(.38) saturate(.6)', bd: on ? '#FFE591' : '#392F1A', sh: on ? '0 30px 90px rgba(213,175,102,.4)' : '0 0 0 rgba(0,0,0,0)' });
     });
-    const khamrah = D.khamrah.map(k => ({ n: k.nombre, badge: k.sello, t: k.texto, price: show && k.precio ? k.precio : 'Consultar precio', wa: msg('Lattafa Khamrah ' + k.nombre) }));
+    const khamrah = D.khamrah.map(k => ({ n: k.nombre, badge: k.sello, t: k.texto, img: k.img, price: show && k.precio ? k.precio : 'Consultar precio', wa: msg('Lattafa Khamrah ' + k.nombre) }));
     const dupes = D.dupes.map(d => ({ n: d.nombre, i: d.inspirado, img: d.img, wa: msg(d.nombre) }));
+
+    // Pestañas de colecciones
+    const TABS = [['Lattafa Khamrah', 'La colección Khamrah'], ['Dupes de lujo', 'Lujo árabe al alcance de tus manos']];
+    const tab = this.state.tab;
+    const tabs = TABS.map((t, i) => ({ label: t[0], pick: () => this.setState({ tab: i }), bg: i === tab ? '#D5AF66' : 'transparent', fg: i === tab ? '#000' : '#D5AF66' }));
+
+    // Catálogo "Para ella": filtro por rango + búsqueda, 12 visibles salvo "ver todo"
+    const LIM = 12;
     const cur = D.rangos[this.state.rango] || D.rangos[0];
-    const ella = D.catalogoElla.filter(e => e.precio >= cur[1] && e.precio <= cur[2]).map(e => ({ n: e.nombre, price: show ? fmt(e.precio) : 'Consultar', wa: msg(e.nombre) }));
-    const rangos = D.rangos.map((r, i) => ({ label: r[0], pick: () => this.setState({ rango: i }), bg: i === this.state.rango ? '#1C1A17' : '#fff', fg: i === this.state.rango ? '#FFE591' : '#1C1A17' }));
+    const q = this.state.q.trim().toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '');
+    const norm = s => s.toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '');
+    const filtrado = D.catalogoElla.filter(e => e.precio >= cur[1] && e.precio <= cur[2] && (!q || norm(e.nombre).includes(q)));
+    const visibles = this.state.todo ? filtrado : filtrado.slice(0, LIM);
+    const ella = visibles.map(e => ({ n: e.nombre, price: show ? fmt(e.precio) : 'Consultar', wa: msg(e.nombre) }));
+    const rangos = D.rangos.map((r, i) => {
+      const on = i === this.state.rango;
+      return { label: r[0], pick: () => this.setState({ rango: i, todo: false }), bg: on ? '#F6B1CA' : 'transparent', fg: on ? '#000' : '#EEE6E6', bd: on ? '#F6B1CA' : '#392F1A' };
+    });
+    const ellaInfo = filtrado.length === 0 ? 'Sin resultados. Escríbenos y te lo conseguimos.' : 'Mostrando ' + visibles.length + ' de ' + filtrado.length + ' · toca una para pedirla por WhatsApp';
+
     const FR = {
       'Que pregunten qué perfume llevas': ['Que todos pregunten', 'qué perfume llevas.'],
       'Tu aroma llega antes que tú': ['Tu aroma llega', 'antes que tú.'],
@@ -202,15 +295,24 @@ class Component extends DCLogic {
     const fr = FR[this.props.frase] || FR['Que pregunten qué perfume llevas'];
     const fondo = this.props.fondo ?? 'Notas olfativas';
     const particles = Array.from({ length: 34 }, (_, i) => ({ x: (i * 37 + 11) % 100, s: 2 + (i % 3) }));
+    const LAT = '10.0196451', LNG = '-84.2161836';
     return {
-      products, spot, aP: spot[A] || {}, khamrah, dupes, ella, ellaCount: ella.length, rangos, particles,
+      products, spot, aP: spot[A] || {}, khamrah, dupes, particles,
+      tabs, tabTitle: TABS[tab][1], tabKhamrah: tab === 0, tabDupes: tab === 1,
+      ella, ellaTotal: D.catalogoElla.length, ellaInfo, rangos, buscar: this.buscar,
+      hayMas: filtrado.length > LIM, toggleTodo: () => this.setState({ todo: !this.state.todo }),
+      toggleLabel: this.state.todo ? 'Ver menos' : 'Ver las ' + filtrado.length,
+      railPrev: this.rail(-1), railNext: this.rail(1),
       fraseA: fr[0], fraseB: fr[1],
       fondoNotas: fondo === 'Notas olfativas', fondoCelosia: fondo === 'Celosía árabe', fondoBruma: fondo === 'Bruma dorada',
       move: this.move, promoActiva: this.props.promoActiva ?? true,
       wa: txt('Hola Perfumarte, quiero información de un perfume'),
       waTenis: txt('Hola Perfumarte, quiero información de los tenis originales'),
+      waPromo: txt('Hola Perfumarte, quiero aprovechar el 15% en mi segundo perfume'),
       telDisplay: '+506 ' + num.slice(0, 4) + ' ' + num.slice(4),
-      mapUrl: 'https://www.google.com/maps/search/?api=1&query=' + encodeURIComponent('Calle 4, Alajuela Centro, diagonal a Pollos Papi La Corte')
+      mapPlace: 'https://maps.google.com/?cid=1484418381249927472',
+      mapDir: 'https://www.google.com/maps/dir/?api=1&destination=' + LAT + ',' + LNG,
+      waze: 'https://waze.com/ul?ll=' + LAT + ',' + LNG + '&navigate=yes'
     };
   }
 }

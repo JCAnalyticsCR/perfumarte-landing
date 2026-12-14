@@ -8,6 +8,18 @@ npx serve .
 
 ---
 
+## Versión 2 (13 dic 2026): cambios sobre el handoff original
+
+El prototipo publicado ya no sigue al pie de la letra las secciones descritas más abajo; estas son las diferencias:
+
+- **Menos scroll:** de ~6.800 px a ~3.900 px en escritorio. "Perfumes" pasa a carrusel horizontal con flechas; Khamrah y Dupes se unen en una sección con pestañas; Tenis y la promoción comparten una franja.
+- **Catálogo "Para ella" reducido:** fondo negro con acento rosa, buscador (ignora tildes), filtros por rango y 12 resultados visibles con botón "Ver las N".
+- **Todo es clicable:** cada tarjeta de perfume, Khamrah, dupe y fila del catálogo abre WhatsApp con el mensaje prellenado del producto (pestaña nueva).
+- **Redes reales:** Facebook, Instagram y TikTok `@perfumaaartecr` en el header (escritorio) y el footer.
+- **Ubicación real:** mapa de Google embebido sobre la ficha de Perfumarte CR (10.0196451, -84.2161836 · `2Q9M+VG`), botones "Cómo llegar" (Google Maps) y Waze, y horario de la ficha: lunes a sábado 9:30 a.m. a 5:30 p.m., domingo 9:30 a.m. a 3:30 p.m.
+- **Prueba social:** franja de confianza con "★ 5,0 en Google · 37 reseñas" enlazada a la ficha.
+- **Crédito:** "Elaborado por JC Analytics" en el pie.
+
 # Handoff: Landing de Perfumarte CR ("Sala privada")
 
 ## Resumen
