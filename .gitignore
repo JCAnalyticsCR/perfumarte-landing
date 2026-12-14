@@ -1,0 +1,16 @@
+# Sistema
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Dependencias y builds
+node_modules/
+dist/
+.astro/
+.next/
+
+# Secretos y contexto local
+.env
+.env.*
+CLAUDE.local.md
+*.zip
