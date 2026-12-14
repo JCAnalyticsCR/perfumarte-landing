@@ -15,8 +15,8 @@
 <meta property="og:url" content="https://jcanalyticscr.github.io/perfumarte-landing/">
 <meta property="og:title" content="Perfumarte CR · Que todos pregunten qué perfume llevas">
 <meta property="og:description" content="Perfumes de diseñador, árabes y tenis originales en Alajuela Centro. ★ 5,0 en Google · Entrega en todo Costa Rica · Atención por WhatsApp.">
-<meta property="og:image" content="https://jcanalyticscr.github.io/perfumarte-landing/img/og-perfumarte.jpg">
-<meta property="og:image:secure_url" content="https://jcanalyticscr.github.io/perfumarte-landing/img/og-perfumarte.jpg">
+<meta property="og:image" content="https://jcanalyticscr.github.io/perfumarte-landing/img/og-perfumarte-v2.jpg">
+<meta property="og:image:secure_url" content="https://jcanalyticscr.github.io/perfumarte-landing/img/og-perfumarte-v2.jpg">
 <meta property="og:image:type" content="image/jpeg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -24,7 +24,7 @@
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Perfumarte CR · Que todos pregunten qué perfume llevas">
 <meta name="twitter:description" content="Perfumes de diseñador, árabes y tenis originales en Alajuela Centro. Entrega en todo Costa Rica.">
-<meta name="twitter:image" content="https://jcanalyticscr.github.io/perfumarte-landing/img/og-perfumarte.jpg">
+<meta name="twitter:image" content="https://jcanalyticscr.github.io/perfumarte-landing/img/og-perfumarte-v2.jpg">
 <script src="./support.js"></script>
 </head>
 <body>
@@ -63,10 +63,20 @@ input.ph::-webkit-search-cancel-button{-webkit-appearance:none}
 .vb-iframe{min-height:260px!important}
 .vb-map-panel{min-height:260px!important}
 input.ph{font-size:16px!important;width:100%!important}
-.fgen{display:grid!important;grid-template-columns:repeat(2,1fr);width:100%}
-.fgen>button{min-height:44px;padding:10px 8px!important;letter-spacing:.1em!important;white-space:nowrap}
+.cat-head{gap:10px!important;margin-bottom:12px!important}
+.cat-head h2{font-size:22px!important;margin-top:8px!important}
+.cat-n{display:none}
+input.ph{padding:11px 14px!important}
+.cat-filtros{gap:8px!important;margin-bottom:10px!important}
+.fgen{display:grid!important;grid-template-columns:repeat(4,1fr);width:100%}
+.fgen>button{min-height:44px;padding:6px 2px!important;font-size:9.5px!important;letter-spacing:.06em!important;white-space:nowrap;line-height:1.25}
+.fgen>button span{display:block;font-size:10px}
 .fprecio{flex-wrap:nowrap!important;overflow-x:auto;width:100%;padding-bottom:2px}
-.fprecio>button{flex:none;min-height:40px;white-space:nowrap}
+.fprecio>button{flex:none;min-height:36px;padding:7px 12px!important;white-space:nowrap}
+.cat-fila{padding:8px 14px!important;font-size:12px!important}
+.cat-fila>span:first-child{gap:1px!important}
+.cat-pie{margin-top:10px!important;font-size:11px!important;gap:8px!important}
+.cat-pie button{width:100%;min-height:44px}
 .wa-fab{right:16px!important;padding:0!important;width:56px;height:56px;justify-content:center}
 .wa-fab svg{width:28px;height:28px}
 .wa-txt{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
@@ -82,7 +92,7 @@ input.ph{font-size:16px!important;width:100%!important}
   <!-- HEADER -->
   <div data-screen-label="Header" style="position:sticky;top:0;z-index:20;background:rgba(0,0,0,.86);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:1px solid #392F1A">
     <div style="max-width:1168px;margin:0 auto;padding:10px clamp(20px,4.4vw,56px);display:flex;align-items:center;justify-content:space-between;gap:16px 28px">
-      <a href="#inicio" style="width:150px;height:44px;overflow:hidden;flex:none;display:block"><img src="img/p02.jpg" alt="PerfumArte" style="width:168px;margin:-85px 0 0 -11px;mix-blend-mode:screen;display:block"></a>
+      <a href="#inicio" aria-label="Perfumarte CR, ir al inicio" style="flex:none;display:block;line-height:0;transition:filter .3s" style-hover="filter:drop-shadow(0 0 10px rgba(213,175,102,.45))"><img src="img/logo-palabra.webp" alt="PerfumArte" width="140" height="41" style="height:41px;width:auto;display:block"></a>
       <div class="nav" style="display:flex;gap:clamp(16px,2.6vw,32px);font-size:11px;font-weight:500;letter-spacing:.2em;text-transform:uppercase">
         <a href="#perfumes" style="color:#EEE6E6;text-decoration:none" style-hover="color:#FFE591">Perfumes</a><a href="#colecciones" style="color:#EEE6E6;text-decoration:none" style-hover="color:#FFE591">Colecciones</a><a href="#catalogo" style="color:#EEE6E6;text-decoration:none" style-hover="color:#FFE591">Catálogo</a><a href="#tenis" style="color:#EEE6E6;text-decoration:none" style-hover="color:#FFE591">Tenis</a><a href="#ubicacion" style="color:#EEE6E6;text-decoration:none" style-hover="color:#FFE591">Ubicación</a>
       </div>
@@ -190,11 +200,11 @@ input.ph{font-size:16px!important;width:100%!important}
 
   <!-- III · CATÁLOGO (ella / él / unisex) -->
   <div id="catalogo" class="sec" data-screen-label="Catálogo" style="max-width:1168px;margin:0 auto;padding:60px clamp(20px,4.4vw,56px);scroll-margin-top:66px">
-    <div style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-end;gap:18px 24px;margin-bottom:22px">
-      <div><div class="kicker">III · Catálogo con precios</div><h2 style="margin:12px 0 0;font-size:clamp(26px,3vw,34px);font-weight:700">Encontrá tu fragancia <span style="font-family:Allura,cursive;font-weight:400;font-size:1.3em;color:#D5AF66">· {{ catTotal }} opciones</span></h2></div>
+    <div class="cat-head" style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-end;gap:18px 24px;margin-bottom:22px">
+      <div><div class="kicker">III · Catálogo con precios</div><h2 style="margin:12px 0 0;font-size:clamp(26px,3vw,34px);font-weight:700">Encontrá tu fragancia <span class="cat-n" style="font-family:Allura,cursive;font-weight:400;font-size:1.3em;color:#D5AF66">· {{ catTotal }} opciones</span></h2></div>
       <input class="ph" type="search" inputmode="search" enterkeyhint="search" autocomplete="off" onInput="{{ buscar }}" placeholder="Buscar marca o perfume…" aria-label="Buscar en el catálogo" style="width:min(100%,300px);box-sizing:border-box;background:#0d0c0a;border:1px solid #392F1A;color:#EEE6E6;font:400 13px Montserrat,sans-serif;padding:13px 16px;outline:none">
     </div>
-    <div style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:12px 20px;margin-bottom:18px">
+    <div class="cat-filtros" style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:12px 20px;margin-bottom:18px">
       <div class="fgen" role="group" aria-label="Filtrar por estilo" style="display:flex;border:1px solid #392F1A">
         <sc-for list="{{ generos }}" as="g" hint-placeholder-count="4"><button onClick="{{ g.pick }}" aria-pressed="{{ g.on }}" style="font:600 11px Montserrat,sans-serif;letter-spacing:.16em;text-transform:uppercase;padding:12px 18px;border:0;cursor:pointer;background:{{ g.bg }};color:{{ g.fg }}">{{ g.label }} <span style="opacity:.6;font-weight:500">{{ g.count }}</span></button></sc-for>
       </div>
@@ -203,9 +213,9 @@ input.ph{font-size:16px!important;width:100%!important}
       </div>
     </div>
     <div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,250px),1fr));gap:1px;background:#392F1A;border:1px solid #392F1A;border-top:2px solid {{ catAccent }}">
-      <sc-for list="{{ cat }}" as="e" hint-placeholder-count="12"><a href="{{ e.wa }}" target="_blank" rel="noopener" aria-label="Cotizar {{ e.n }} por WhatsApp" style="display:flex;justify-content:space-between;align-items:center;gap:12px;padding:12px 16px;background:#000;font-size:12.5px;color:#EEE6E6;text-decoration:none" style-hover="background:#1C1A17;color:#FFE591"><span style="display:flex;flex-direction:column;gap:3px;min-width:0"><span style="font-size:10px;font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:{{ e.gc }}">{{ e.gl }}</span><span>{{ e.n }}</span></span><span style="font-weight:700;color:{{ e.pc }};white-space:nowrap;font-size:{{ e.ps }}">{{ e.price }}</span></a></sc-for>
+      <sc-for list="{{ cat }}" as="e" hint-placeholder-count="12"><a class="cat-fila" href="{{ e.wa }}" target="_blank" rel="noopener" aria-label="Cotizar {{ e.n }} por WhatsApp" style="display:flex;justify-content:space-between;align-items:center;gap:12px;padding:12px 16px;background:#000;font-size:12.5px;color:#EEE6E6;text-decoration:none" style-hover="background:#1C1A17;color:#FFE591"><span style="display:flex;flex-direction:column;gap:3px;min-width:0"><span style="font-size:10px;font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:{{ e.gc }}">{{ e.gl }}</span><span>{{ e.n }}</span></span><span style="font-weight:700;color:{{ e.pc }};white-space:nowrap;font-size:{{ e.ps }}">{{ e.price }}</span></a></sc-for>
     </div>
-    <div style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:12px;margin-top:16px;font-size:12px;color:#cfc7b8">
+    <div class="cat-pie" style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:12px;margin-top:16px;font-size:12px;color:#cfc7b8">
       <span>{{ catInfo }}</span>
       <sc-if value="{{ hayMas }}" hint-placeholder-val="{{ true }}"><button onClick="{{ toggleTodo }}" style="font:700 11px Montserrat,sans-serif;letter-spacing:.16em;text-transform:uppercase;padding:12px 20px;border:1px solid #D5AF66;background:transparent;color:#D5AF66;cursor:pointer" style-hover="background:#D5AF66;color:#000">{{ toggleLabel }}</button></sc-if>
     </div>
@@ -310,7 +320,7 @@ input.ph{font-size:16px!important;width:100%!important}
 
         <!-- Logo + tagline -->
         <div style="display:flex;align-items:center;gap:16px">
-          <a href="#inicio" style="display:block;flex:none"><img src="img/p02.jpg" alt="PerfumArte" width="96" height="96" style="width:96px;height:96px;mix-blend-mode:screen;display:block"></a>
+          <a href="#inicio" style="display:block;flex:none"><img src="img/logo-completo.webp" alt="PerfumArte · El arte de la fragancia" width="112" height="93" loading="lazy" style="width:112px;height:auto;display:block"></a>
           <p style="margin:0;font-size:12px;line-height:1.6;color:#cfc7b8">El arte de la fragancia<br>Alajuela Centro, Costa Rica.</p>
         </div>
 
@@ -473,7 +483,7 @@ class Component extends DCLogic {
 
     // Catálogo con filtros por estilo (ella / él / unisex), rango de precio y búsqueda; 12 visibles salvo "ver todo".
     // precio 0 = sin precio publicado: se muestra "Consultar precio" y solo aparece con el rango "Todos".
-    const LIM = 12;
+    const LIM = (typeof window !== 'undefined' && window.matchMedia && window.matchMedia('(max-width:760px)').matches) ? 6 : 12;
     const GEN = [['todos', 'Todos', '#D5AF66'], ['ella', 'Para ella', '#F6B1CA'], ['el', 'Para él', '#8FB8DE'], ['unisex', 'Unisex', '#EEE6E6']];
     const fuente = { ella: D.catalogoElla || [], el: D.catalogoEl || [], unisex: D.catalogoUnisex || [] };
     const tag = g => (fuente[g] || []).map(e => Object.assign({ g: g }, e));
